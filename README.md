@@ -37,7 +37,7 @@
 
 如果这个演示版对您的教学或研究有帮助，可以这样引用：
 
-> 卢晓妍, 梁宇, 等. 靓中文·备课智能体（演示版）[CP/OL]. 北京: 北京语言大学, 2026. https://github.com/Lit-Chinese/beike-agent-demo
+> 梁宇, 卢晓妍, 等. 靓中文·备课智能体（演示版）[CP/OL]. 北京: 北京语言大学, 2026[2026-12-19]. https://github.com/Lit-Chinese/beike-agent-demo.
 
 ## 资助
 
