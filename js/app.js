@@ -501,7 +501,7 @@
   function openAbout() {
     openModal('关于演示版', '', h('div', { class: 'about' },
       h('img', { src: 'assets/img/logo.webp', alt: '靓中文 Lit Chinese' }),
-      h('p', { style: 'text-align:center' }, '靓中文（Lit Chinese）· 国际中文教师备课智能体'),
+      h('p', { style: 'text-align:center' }, '靓中文（Lit Chinese）· 国际中文教师备课系统'),
       h('h3', null, '这是什么'),
       h('p', null, '一个给国际中文教师用的备课助手：老师给一课教材，它和老师一起写教案、做课件、做课堂游戏和打印材料。它的特别之处是把“怎么想的”摆出来——停下来检查什么、查了哪本书、几种做法里选了哪种、没选的为什么不选。'),
       h('h3', null, '演示版和正式版的区别'),
